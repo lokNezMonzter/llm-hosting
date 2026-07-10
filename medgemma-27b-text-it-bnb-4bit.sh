@@ -30,7 +30,7 @@ docker run -d \
   --model "$MODEL_ID" \
   --max-model-len "$MAX_CTX" \
   --gpu-memory-utilization 0.95 \
-  --max-num-seqs 32 \
+  --max-num-seqs 48 \
   --dtype bfloat16 \
   --quantization bitsandbytes \
   --load-format bitsandbytes \

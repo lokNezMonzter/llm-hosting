@@ -35,7 +35,7 @@ docker run -d \
   --model $MODEL_ID \
   --max-model-len $MAX_CTX \
   --gpu-memory-utilization 0.96 \
-  --max-num-seqs 6 \
+  --max-num-seqs 16 \
   --enable-prefix-caching \
   --enable-chunked-prefill \
   --max-num-batched-tokens 2048 \
